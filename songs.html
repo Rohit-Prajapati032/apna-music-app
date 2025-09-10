@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apna Music</title>
+    
+    <!-- bootstarp css link  -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <!-- google font  -->
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+       <nav class="navbar bg-body-tertiary" id="navbar-boder">
+        <div class="container-fluid">
+          <a class="navbar-brand">APNA MUSIC</a>
+          <form class="d-flex" role="search">
+            <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" id="search">
+            <button class="btn btn-outline-success" type="submit" id="searchButton">Search</button>
+          </form>
+            <button class="btn btn-outline-success" type="submit" id="signOutBtn">Sign Out</button>
+        </div>
+      </nav>
+    </header>
+    <main>
+        <div class="welMusic d-flex justify-content-center  align-items-center ">
+            <h1>Welcome to Apna Music </h1>
+            <p>Your one-stop destination for all your music needs.</p>
+            <hr>
+        </div>
+        <div class="container">
+            <div class="row" id="root">
+
+                <!-- print the songs  -->
+                 
+            </div>
+        
+        </div>
+    </main>
+    <footer>
+            <div class="text-center mt-5 border-top position-sticky bottom-0 end-0">
+                <p>&copy; 2023 Apna Music. All rights reserved.</p>
+            </div>
+
+        </footer>
+    <!-- bootstarp js link  -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script src="/scripts/controller/controller.js" type="module"></script>
+</body>
+</html>

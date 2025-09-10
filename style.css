@@ -1,0 +1,42 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.container-fluid a{
+    font-size: 2em;
+    color: green;
+    font-weight: 800;
+}
+.welMusic {
+  flex-direction: column;
+  padding-top: 3em;
+}
+hr {
+  text-align: center;
+  width: 60%;
+}
+.row {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2em;
+}
+.songCard {
+  width: 18rem;
+  height: 22rem;
+}
+.songImage {
+  width: 17rem;
+  height: 11rem;
+}
+
+.audioControls {
+  width: 95%;
+}
+.text-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 20vh;
+}
