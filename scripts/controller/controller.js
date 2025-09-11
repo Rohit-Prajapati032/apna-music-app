@@ -1,6 +1,5 @@
 import { signOut } from '../auth/signOutAuth.js';
 import { songOperations } from '../modle/songservices.js';
-import getsongs from '../utils/apiclint.js';
 
 const bindEvents = () => {
   const searchBtn = document.querySelector("#searchButton");
@@ -42,7 +41,7 @@ let previousSong;
  }
 
 const printSong = (currentSong) => {
-  console.log("current songs", currentSong);
+  // console.log("current songs", currentSong);
   // songId, songName, songImgUrl, songAudioUrl
   //Dom 
   const songDiv = document.createElement('div');

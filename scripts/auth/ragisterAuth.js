@@ -21,18 +21,18 @@ const signUpBtn = document.getElementById('signUp');
 //signup 
 signUpBtn.addEventListener('click', (event) => {
     event.preventDefault();
-    alert("user register");
+    // alert("user register");
     const name = document.getElementById('name').value;
     const email = document.getElementById('email').value;
     const password = document.getElementById('password').value;
     const auth = getAuth();
-    console.log(email, password);
+    // console.log(email, password);
     createUserWithEmailAndPassword(auth, email, password)
         .then((userCredential) => {
             // Signed up 
             const user = userCredential.user;
             console.log(user);
-            window.location.href = 'songs.html';
+            window.location.href = 'apnaMusic.html';
             // ...
         })
         .catch((error) => {

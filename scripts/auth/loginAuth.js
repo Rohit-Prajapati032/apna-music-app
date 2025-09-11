@@ -21,7 +21,7 @@ const loginBtn = document.getElementById('loginBtn');
 //signup 
 loginBtn.addEventListener('click', (event) => {
     event.preventDefault();
-    alert("user register");
+    // alert("user register");
     const email = document.getElementById('loginEmail').value;
     const password = document.getElementById('loginPassword').value;
     const auth = getAuth();
@@ -31,7 +31,8 @@ loginBtn.addEventListener('click', (event) => {
             // Signed up 
             const user = userCredential.user;
             console.log(user);
-            window.location.href = 'songs.html';
+            window.location.href = 'apnaMusic.html';
+
             // ...
         })
         .catch((error) => {
